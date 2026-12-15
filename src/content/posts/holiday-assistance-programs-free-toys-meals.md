@@ -1,5 +1,5 @@
 ---
-title: "Holiday Assistance Programs 2026: Free Toys, Meals & Utility Help Before Winter"
+title: "Holiday Assistance Programs: Free Toys, Meals & Utility Help Before Winter"
 excerpt: "Need help this 2026 holiday? Here are real holiday assistance programs for free Christmas toys, free holiday meals, and winter utility protection to keep your heat on. Apply before winter."
 segment: "financial-support-resources"
 icon: "calendar"
