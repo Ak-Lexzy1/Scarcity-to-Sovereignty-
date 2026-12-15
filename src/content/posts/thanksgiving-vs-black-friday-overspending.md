@@ -7,7 +7,7 @@ date: "2026-10-18"
 readTime: "16 min read"
 ---
 
-*Last reviewed: October 2026. Deals, dates and survey figures change every season, so confirm prices and return policies directly with each store before you buy.*
+*Deals, dates and survey figures change every season, so confirm prices and return policies directly with each store before you buy.*
 
 I want you to picture this in your mind. It's the Wednesday before Thanksgiving. Your cart holds a turkey breast, two bags of potatoes and a pie you swore you'd bake yourself. Then your phone buzzes: "Doorbusters start now. 14 hours left." You tap it for one second. Forty minutes later, you've checked out of two different stores. Did you noticed what just happened?
 
