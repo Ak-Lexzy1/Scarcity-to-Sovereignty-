@@ -7,7 +7,7 @@ date: "2026-10-21"
 readTime: "10 min read"
 ---
 
-*Last reviewed: October 2026. Pay rules depend on your employer, your job classification and your state, so confirm details with your HR team and your state labor department.*
+*Pay rules depend on your employer, your job classification and your state, so confirm details with your HR team and your state labor department.*
 
 It's the Monday before Thanksgiving. Your calendar says the office is closed Thursday, your group chat is planning a potluck, and one quiet question sits at the back of your mind: will that day show up on my paycheck?
 
